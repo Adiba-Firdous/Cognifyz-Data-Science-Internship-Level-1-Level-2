@@ -1,0 +1,75 @@
+LEVEL 1 — TASK 3: GEOSPATIAL ANALYSIS
+Rows with valid latitude/longitude: 9,551
+
+Restaurant counts by city:
+City
+New Delhi          5473
+Gurgaon            1118
+Noida              1080
+Faridabad           251
+Ghaziabad            25
+Bhubaneshwar         21
+Lucknow              21
+Ahmedabad            21
+Amritsar             21
+Guwahati             21
+Rio de Janeiro       20
+Bras�_lia            20
+Albany               20
+Doha                 20
+Cape Town            20
+Manchester           20
+London               20
+Edinburgh            20
+Birmingham           20
+Wellington City      20
+
+Restaurant counts by country code:
+Country Code
+1      8652
+216     434
+215      80
+30       60
+189      60
+214      60
+148      40
+208      34
+14       24
+162      22
+94       21
+166      20
+184      20
+191      20
+37        4
+
+City-level restaurant count and mean rating (top 20 cities):
+              restaurant_count  average_rating
+City                                          
+New Delhi                 5473           2.439
+Gurgaon                   1118           2.651
+Noida                     1080           2.036
+Faridabad                  251           1.867
+Ghaziabad                   25           2.852
+Bhubaneshwar                21           3.981
+Lucknow                     21           4.195
+Guwahati                    21           4.190
+Ahmedabad                   21           4.162
+Amritsar                    21           3.686
+Abu Dhabi                   20           4.300
+Albany                      20           3.555
+Agra                        20           3.965
+Savannah                    20           4.155
+Surat                       20           3.935
+Augusta                     20           4.130
+Aurangabad                  20           3.375
+Auckland                    20           4.275
+Athens                      20           4.200
+Ankara                      20           4.305
+
+Pearson correlations among latitude, longitude and rating:
+                  Latitude  Longitude  Aggregate rating
+Latitude            1.0000     0.0432            0.0005
+Longitude           0.0432     1.0000           -0.1168
+Aggregate rating    0.0005    -0.1168            1.0000
+
+Caution: geographic correlation is descriptive and does not establish that location causes ratings.

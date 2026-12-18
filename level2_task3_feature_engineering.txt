@@ -1,0 +1,21 @@
+LEVEL 2 — TASK 3: FEATURE ENGINEERING
+Created features:
+- Restaurant Name Length: character count in restaurant name.
+- Address Length: character count in address.
+- Has Table Booking: Yes=1, No=0.
+- Has Online Delivery: Yes=1, No=0.
+- Is Delivering Now: Yes=1, No=0.
+- Cuisine Count: number of cuisine entries separated by commas.
+
+Feature preview:
+                         Restaurant Name  Restaurant Name Length  Address Length  Has Table Booking  Has Online Delivery  Is Delivering Now  Cuisine Count
+                        Le Petit Souffle                      16              71                  1                    0                  0              3
+                        Izakaya Kikufuji                      16              67                  1                    0                  0              1
+                  Heat - Edsa Shangri-La                      22              56                  1                    0                  0              4
+                                    Ooma                       4              70                  0                    0                  0              2
+                             Sambo Kojin                      11              64                  1                    0                  0              2
+                            Din Tai Fung                      12              71                  0                    0                  0              1
+                              Buffet 101                      10              83                  1                    0                  0              2
+                                 Vikings                       7              81                  1                    0                  0              4
+Spiral - Sofitel Philippine Plaza Manila                      40              69                  1                    0                  0              3
+                                Locavore                       8              67                  1                    0                  0              1

@@ -1,0 +1,101 @@
+LEVEL 1 — TASK 2: DESCRIPTIVE ANALYSIS
+Numerical descriptive statistics:
+       Restaurant ID  Country Code  Longitude  Latitude  Average Cost for two  Price range  Aggregate rating      Votes
+count   9.551000e+03      9551.000   9551.000  9551.000              9551.000     9551.000          9551.000   9551.000
+mean    9.051128e+06        18.366     64.127    25.854              1199.211        1.805             2.666    156.910
+std     8.791521e+06        56.751     41.467    11.008             16121.183        0.906             1.516    430.169
+min     5.300000e+01         1.000   -157.948   -41.330                 0.000        1.000             0.000      0.000
+25%     3.019625e+05         1.000     77.081    28.479               250.000        1.000             2.500      5.000
+50%     6.004089e+06         1.000     77.192    28.570               400.000        2.000             3.200     31.000
+75%     1.835229e+07         1.000     77.282    28.643               700.000        2.000             3.700    131.000
+max     1.850065e+07       216.000    174.832    55.977            800000.000        4.000             4.900  10934.000
+
+Top values for Country Code:
+Country Code
+1      8652
+216     434
+215      80
+30       60
+189      60
+214      60
+148      40
+208      34
+14       24
+162      22
+94       21
+166      20
+184      20
+191      20
+37        4
+
+Top values for City:
+City
+New Delhi         5473
+Gurgaon           1118
+Noida             1080
+Faridabad          251
+Ghaziabad           25
+Bhubaneshwar        21
+Lucknow             21
+Ahmedabad           21
+Amritsar            21
+Guwahati            21
+Rio de Janeiro      20
+Bras�_lia           20
+Albany              20
+Doha                20
+Cape Town           20
+
+Top values for Cuisines:
+Cuisines
+North Indian                      936
+North Indian, Chinese             511
+Chinese                           354
+Fast Food                         354
+North Indian, Mughlai             334
+Cafe                              299
+Bakery                            218
+North Indian, Mughlai, Chinese    197
+Bakery, Desserts                  170
+Street Food                       149
+Pizza, Fast Food                  131
+Chinese, Fast Food                118
+Mithai, Street Food               116
+South Indian                      112
+Bakery, Fast Food                 108
+
+Top cuisines (individual cuisine tokens):
+Cuisines
+North Indian    3960
+Chinese         2735
+Fast Food       1986
+Mughlai          995
+Italian          764
+Bakery           745
+Continental      736
+Cafe             703
+Desserts         653
+South Indian     636
+Street Food      562
+American         390
+Pizza            381
+Mithai           380
+Burger           251
+
+Top cities by restaurant count:
+City
+New Delhi         5473
+Gurgaon           1118
+Noida             1080
+Faridabad          251
+Ghaziabad           25
+Bhubaneshwar        21
+Lucknow             21
+Ahmedabad           21
+Amritsar            21
+Guwahati            21
+Rio de Janeiro      20
+Bras�_lia           20
+Albany              20
+Doha                20
+Cape Town           20

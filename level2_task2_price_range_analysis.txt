@@ -1,0 +1,28 @@
+LEVEL 2 — TASK 2: PRICE RANGE ANALYSIS
+Restaurant counts by price range:
+Price range
+1    4444
+2    3113
+3    1408
+4     586
+
+Rating statistics by price range:
+             count   mean  median
+Price range                      
+1             4444  2.000     2.9
+2             3113  2.941     3.3
+3             1408  3.683     3.8
+4              586  3.818     3.9
+
+Rating color summary:
+              count   mean
+Rating color              
+Dark Green      301  4.660
+Green          1079  4.168
+Yellow         2100  3.683
+Orange         3737  3.052
+Red             186  2.298
+White          2148  0.000
+
+Price range with highest average rating: 4 (mean rating 3.818)
+Rating color associated with highest mean aggregate rating: Dark Green (4.660)

@@ -1,0 +1,91 @@
+LEVEL 1 — TASK 1: DATA EXPLORATION AND PREPROCESSING
+Dataset dimensions: 9,551 rows × 21 columns
+
+Column data types:
+Restaurant ID             int64
+Restaurant Name          object
+Country Code              int64
+City                     object
+Address                  object
+Locality                 object
+Locality Verbose         object
+Longitude               float64
+Latitude                float64
+Cuisines                 object
+Average Cost for two      int64
+Currency                 object
+Has Table booking        object
+Has Online delivery      object
+Is delivering now        object
+Switch to order menu     object
+Price range               int64
+Aggregate rating        float64
+Rating color             object
+Rating text              object
+Votes                     int64
+
+Missing values by column:
+Cuisines                9
+Restaurant Name         0
+Country Code            0
+City                    0
+Restaurant ID           0
+Address                 0
+Locality                0
+Longitude               0
+Locality Verbose        0
+Latitude                0
+Average Cost for two    0
+Currency                0
+Has Table booking       0
+Has Online delivery     0
+Is delivering now       0
+Switch to order menu    0
+Price range             0
+Aggregate rating        0
+Rating color            0
+Rating text             0
+Votes                   0
+
+Duplicate rows: 0
+
+Rows after conservative missing-value handling and duplicate removal: 9,551
+Duplicate rows removed: 0
+
+Aggregate rating value counts:
+Aggregate rating
+0.0    2148
+1.8       1
+1.9       2
+2.0       7
+2.1      15
+2.2      27
+2.3      47
+2.4      87
+2.5     110
+2.6     191
+2.7     250
+2.8     315
+2.9     381
+3.0     468
+3.1     519
+3.2     522
+3.3     483
+3.4     498
+3.5     480
+3.6     458
+3.7     427
+3.8     400
+3.9     335
+4.0     266
+4.1     274
+4.2     221
+4.3     174
+4.4     144
+4.5      95
+4.6      78
+4.7      42
+4.8      25
+4.9      61
+
+Interpretation: Aggregate rating is numeric/continuous. Its distribution should be examined for concentration or skew; class-imbalance terminology is relevant only if ratings are deliberately grouped into classes.

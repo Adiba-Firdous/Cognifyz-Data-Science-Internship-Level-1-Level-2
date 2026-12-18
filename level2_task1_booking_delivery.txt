@@ -1,0 +1,27 @@
+LEVEL 2 — TASK 1: TABLE BOOKING AND ONLINE DELIVERY
+
+Has Table booking:
+Has Table booking
+No     8393
+Yes    1158
+Yes: 1,158 (12.12%)
+
+Has Online delivery:
+Has Online delivery
+No     7100
+Yes    2451
+Yes: 2,451 (25.66%)
+
+Average rating with/without table booking:
+                   count   mean  median
+Has Table booking                      
+No                  8393  2.559     3.1
+Yes                 1158  3.442     3.6
+
+Online delivery availability by price range (% within price range):
+Has Online delivery     No    Yes
+Price range                      
+1                    84.23  15.77
+2                    58.69  41.31
+3                    70.81  29.19
+4                    90.96   9.04
